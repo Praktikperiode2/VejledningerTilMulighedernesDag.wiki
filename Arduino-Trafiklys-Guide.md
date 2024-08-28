@@ -1,4 +1,4 @@
-# Udstillingsmodel
+# Udstillingsmodel af Ardurino Trafiklys
 * En ekstern powerbank skal tilsluttes for at aktivere modellen.
 
 # Stop for rødt!
@@ -25,7 +25,7 @@ Når du trykker på knappen, sender den et signal til Arduinoen. Arduinoen tjekk
 At bygge og programmere et trafiklys er en sjov måde at lære om programmering på. Vi har set, hvordan en lille computer kan styre noget så stort som trafikken. Og vi har lært, hvad sekventiel udførelse betyder. Så næste gang du står ved et trafiklys, kan du tænke på alle de instruktioner, der får det til at virke.
 
 ## Visualisering
-*Simple model*
+<strong>*Simple model*</strong>
 ~~~mermaid
     sequenceDiagram
         participant User
@@ -43,21 +43,22 @@ At bygge og programmere et trafiklys er en sjov måde at lære om programmering 
         deactivate Arduino
 ~~~
 
-###Forklaring af diagrammet:
+### Forklaring af diagrammet:
 
 *Deltagere:* Vi har tre deltagere: ```User``` (brugeren), ```TrafficLight``` (trafiklyset) og ```Arduino``` (mikrokontrolleren).
 
 *Beskeder:* Linjerne mellem deltagerne repræsenterer beskeder, der sendes mellem dem.
 
-*Aktivering:* ```activate``` og ```deactivate``` viser, hvornår en deltager er aktiv i sekvensen.
-Hvordan læser man diagrammet:
+*Aktivering:* ```activate``` (Trykker på knap og igang lyskrys' cyklus) og ```deactivate``` (Alle lys er røde) viser, hvornår deltagen (her trafikanterne) er aktiv i sekvensen.
+### Hvordan læser man diagrammet:
 
-Brugeren trykker på knappen.
-Trafiklyset modtager signalet og sender det videre til Arduinoen.
-Arduinoen bekræfter modtagelsen og trafiklyset skifter til rødt lys.
-Trafiklyset informerer brugeren om, at alle lys er røde.
+1. Brugeren trykker på knappen.
+2. Trafiklyset modtager signalet og sender det videre til Arduinoen.
+3. Arduinoen bekræfter modtagelsen og trafiklyset skifter til rødt lys.
+4. Trafiklyset informerer trafikanterne om, at alle lys er røde.
 
-*Udvidet model* Ikke vist her på udstillingen
+## *Udvidet Visualiseringsmodel*. 
+<strong>Ikke vist her på udstillingen</strong>
 ~~~mermaid
 sequenceDiagram
     participant User
@@ -90,5 +91,7 @@ sequenceDiagram
 ~~~
 
 *Normal cyklus:* Vi har introduceret en normal cyklus for trafiklyset, der skifter mellem grønt, gult og rødt. Tidsangivelserne er tilføjet for at vise varigheden af hver tilstand.
+
 *Bruger afbryder:* Hvis brugeren trykker på knappen under den normale cyklus, afbrydes cyklussen, og alle lys sættes til rødt.
+
 *Sensor registrerer trafik:* Vi har tilføjet en trafiksensor, der kan sende et signal til Arduinoen, hvis der registreres trafik. Dette kan føre til, at det grønne lys bliver forkortet.
