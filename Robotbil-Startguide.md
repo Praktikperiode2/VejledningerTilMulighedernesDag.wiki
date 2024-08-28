@@ -28,8 +28,9 @@ Efter du har dobbeltklikket på `start.sh`, vil der dukke en boks op, hvor du sk
 
 Når terminalen åbnes, er din robotbil klar til at blive styret.
 
-![Terminal åbnet](./2024-08-23-015417_1920x1080_scrot.png)
+![Terminal åbnet](./images/Robot-biler-Guide-main/2024-08-23-015417_1920x1080_scrot.png)
 
+![Terminal åbnet](https://raw.githubusercontent.com/Praktikperiode2/Vejledninger/main/images/Robot-biler-Guide-main/2024-08-23-015406_1920x1080_scrot.png)
 # Trin 3: Styring af robotbilen
 
 Når scriptet kører, kan du styre robotbilen ved at bruge følgende taster på dit tastatur:
