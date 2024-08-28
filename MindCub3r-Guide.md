@@ -1,7 +1,3 @@
-# Welcome to the Vejledninger wiki!
-Vælg mellem de forskellige vejledninger /Guides til højre i menuen. 
-
-
 ## Tænd
 **For at tænde**: Hold midterknappen nede i cirka 2 sekunder.  
 
