@@ -10,7 +10,7 @@
 >3. Variabler og kontrolstrukturer: 
 >    * Definér en variabel for LED-pinden: int ledPin = 13; 
 >    * Definér en variabel for trykknap-pinden: int buttonPin = 2; 
->4. Kode: 
+> ## Starte Koden: 
 >~~~c
 >void setup() 
 >{
