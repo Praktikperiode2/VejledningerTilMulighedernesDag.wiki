@@ -2,9 +2,7 @@ _**Denne guide viser, hvordan du starter din robotbil op og styrer den med tasta
 
 # Trin 1: Tænd for motoren
 
-<span style="color:blue">some *vlue* text</span>.
-
-Find den <span style="color:red;">*røde* bil</span> eller den <span style="color:green;">grøn bil</span>, som vist på billedet nedenfor. Sørg for at tænde motoren ved at skubbe knappen til "ON"-positionen.
+Find den *røde* bil eller den *grøn* bil, som vist på billedet nedenfor. Sørg for at tænde motoren ved at skubbe knappen til "ON"-positionen.
 
 <p>
 
