@@ -1,5 +1,3 @@
-# Grundlæggende forståelse i Arduino og C-programmering
-
 ## Opgave: Tænd og sluk en LED med en trykknap 
 
 >1. Opsætning af Arduino: 
