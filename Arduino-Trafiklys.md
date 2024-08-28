@@ -20,7 +20,75 @@ Vi har bygget vores trafiklys med nogle små, farvede lys (LED'er) og en knap. N
 
 Når du trykker på knappen, sender den et signal til Arduinoen. Arduinoen tjekker, om der er kommet et nyt signal, og hvis der er, stopper den det normale program og gør alle lys røde. Når du trykker igen, starter programmet forfra.
 
-
 # Konklusion:
 
 At bygge og programmere et trafiklys er en sjov måde at lære om programmering på. Vi har set, hvordan en lille computer kan styre noget så stort som trafikken. Og vi har lært, hvad sekventiel udførelse betyder. Så næste gang du står ved et trafiklys, kan du tænke på alle de instruktioner, der får det til at virke.
+
+## Visualisering
+*Simple model*
+~~~mermaid
+    sequenceDiagram
+        participant User
+        participant TrafficLight
+        participant Arduino
+
+        User ->> TrafficLight: Trykker på knap
+        activate TrafficLight
+        TrafficLight ->> Arduino : Send signal
+        activate Arduino
+        Arduino ->> TrafficLight : Modtag signal
+        TrafficLight ->> TrafficLight : Skift til rødt lys
+        TrafficLight ->> User : Alle lys er røde
+        deactivate TrafficLight
+        deactivate Arduino
+~~~
+
+###Forklaring af diagrammet:
+
+*Deltagere:* Vi har tre deltagere: ```User``` (brugeren), ```TrafficLight``` (trafiklyset) og ```Arduino``` (mikrokontrolleren).
+
+*Beskeder:* Linjerne mellem deltagerne repræsenterer beskeder, der sendes mellem dem.
+
+*Aktivering:* ```activate``` og ```deactivate``` viser, hvornår en deltager er aktiv i sekvensen.
+Hvordan læser man diagrammet:
+
+Brugeren trykker på knappen.
+Trafiklyset modtager signalet og sender det videre til Arduinoen.
+Arduinoen bekræfter modtagelsen og trafiklyset skifter til rødt lys.
+Trafiklyset informerer brugeren om, at alle lys er røde.
+
+*Udvidet model* Ikke vist her på udstillingen
+~~~mermaid
+sequenceDiagram
+    participant User
+    participant TrafficLight
+    participant Arduino
+    participant TrafficSensor
+
+    loop Normal cyklus
+        TrafficLight->>TrafficLight: Grønt lys i 30 sekunder
+        TrafficLight->>TrafficLight: Gul i 5 sekunder
+        TrafficLight->>TrafficLight: Rødt i 30 sekunder
+        alt Bruger afbryder
+            User->>TrafficLight: Trykker på knap
+            activate TrafficLight
+            TrafficLight->>Arduino: Send signal
+            activate Arduino
+            Arduino->>TrafficLight: Modtag signal
+            TrafficLight->>TrafficLight: Sæt alle lys røde
+            TrafficLight->>User: Alle lys er røde
+            deactivate TrafficLight
+            deactivate Arduino
+        end
+        alt Sensor registrerer trafik
+            TrafficSensor->>Arduino: Trafik registreret
+            activate Arduino
+            Arduino->>TrafficLight: Forkort grønt
+            deactivate Arduino
+        end
+    end
+~~~
+
+*Normal cyklus:* Vi har introduceret en normal cyklus for trafiklyset, der skifter mellem grønt, gult og rødt. Tidsangivelserne er tilføjet for at vise varigheden af hver tilstand.
+*Bruger afbryder:* Hvis brugeren trykker på knappen under den normale cyklus, afbrydes cyklussen, og alle lys sættes til rødt.
+*Sensor registrerer trafik:* Vi har tilføjet en trafiksensor, der kan sende et signal til Arduinoen, hvis der registreres trafik. Dette kan føre til, at det grønne lys bliver forkortet.
