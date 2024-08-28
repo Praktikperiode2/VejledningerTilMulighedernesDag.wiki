@@ -12,6 +12,7 @@ Skriv "code ." for at åbne filen i visual studio code
 Sørg for at alle filer er med, klik Go Live nederst til højre.
 ![image](https://github.com/user-attachments/assets/5c3bbcb7-9969-44d5-8ecd-0c3508bf84c3)
 
+Hvordan prøver jeg igen?
 For at prøve igen tryk F5.
 ![image](https://github.com/user-attachments/assets/9ab05969-29c0-4ae3-9f64-bfe67f963f75)
 
