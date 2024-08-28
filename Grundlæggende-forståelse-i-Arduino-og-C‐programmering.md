@@ -25,7 +25,8 @@
 >
 >    if (buttonState == LOW) // Hvis knappen er trykket ned 
 >    { 
->        digitalWrite(ledPin, HIGH); // Tænd LED'en 
+>        digitalWrite(ledPin, HIGH); // Tænd LED'en
+>        delay(1500);
 >    } 
 >    else 
 >    { 
