@@ -25,7 +25,7 @@ Når du trykker på knappen, sender den et signal til Arduinoen. Arduinoen tjekk
 At bygge og programmere et trafiklys er en sjov måde at lære om programmering på. Vi har set, hvordan en lille computer kan styre noget så stort som trafikken. Og vi har lært, hvad sekventiel udførelse betyder. Så næste gang du står ved et trafiklys, kan du tænke på alle de instruktioner, der får det til at virke.
 
 ## Visualisering
-<strong>*Simple model*</strong>
+<strong>*Simple sekvensdiagram for modellen*</strong>
 ~~~mermaid
     sequenceDiagram
         participant User
@@ -57,7 +57,7 @@ At bygge og programmere et trafiklys er en sjov måde at lære om programmering 
 3. Arduinoen bekræfter modtagelsen og trafiklyset skifter til rødt lys.
 4. Trafiklyset informerer trafikanterne om, at alle lys er røde.
 
-## *Udvidet Visualiseringsmodel*. 
+## *Udvidet sekvensdiagram / Visualiseringsmodel*. 
 <strong>Ikke vist her på udstillingen</strong>
 ~~~mermaid
 sequenceDiagram
