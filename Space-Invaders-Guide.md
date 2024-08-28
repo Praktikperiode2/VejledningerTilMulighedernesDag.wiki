@@ -1,3 +1,4 @@
+## Hvordan starter jeg spillet? 
 * For at starte Space Invaders, gå ind i mappen Space invaders-master
 ![image](https://github.com/user-attachments/assets/5134c7b3-3b20-4be5-82ce-b180faa1c05f)
 
