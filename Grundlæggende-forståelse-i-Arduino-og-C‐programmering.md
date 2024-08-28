@@ -34,6 +34,10 @@
 >} 
 >~~~
 
+_**Når opgaven er løst, huske at lægge startekoden på Arduinoen igen, inden næste kunde afprøver en løsning.**_
+
+
+
 ## Løsningsforslag
 
 >~~~c
@@ -54,6 +58,7 @@
 >    if (buttonState == LOW) // Hvis knappen er trykket ned 
 >    { 
 >        digitalWrite(ledPin, HIGH); // Tænd LED'en 
+>        delay(1500);
 >    } 
 >    else 
 >    { 
