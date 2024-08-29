@@ -90,8 +90,8 @@ sequenceDiagram
     end
 ~~~
 
-*Normal cyklus:* Vi har introduceret en normal cyklus for trafiklyset, der skifter mellem grønt, gult og rødt. Tidsangivelserne er tilføjet for at vise varigheden af hver tilstand.
+***Normal cyklus:*** Vi har introduceret en normal cyklus for trafiklyset, der skifter mellem grønt, gult og rødt. Tidsangivelserne er tilføjet for at vise varigheden af hver tilstand.
 
-*Bruger afbryder:* Hvis brugeren trykker på knappen under den normale cyklus, afbrydes cyklussen, og alle lys sættes til rødt.
+***Bruger afbryder:*** Hvis brugeren trykker på knappen under den normale cyklus, afbrydes cyklussen, og alle lys sættes til rødt.
 
-*Sensor registrerer trafik:* Vi har tilføjet en trafiksensor, der kan sende et signal til Arduinoen, hvis der registreres trafik. Dette kan føre til, at det grønne lys bliver forkortet.
+***Sensor registrerer trafik:*** Vi har tilføjet en trafiksensor, der kan sende et signal til Arduinoen, hvis der registreres trafik. Dette kan føre til, at det grønne lys bliver forkortet.
