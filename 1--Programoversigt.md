@@ -1,4 +1,3 @@
-
 # Gå til dagensprogram 
 [***Klik her***](https://github.com/Praktikperiode2/VejledningerTilMulighedernesDag/blob/main/images/Mulighedernes%20Dag%20Program%2029.08%20FINAL%20(003).pdf)
 
