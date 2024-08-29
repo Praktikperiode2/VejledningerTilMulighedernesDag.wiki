@@ -1,4 +1,4 @@
-## Opgave: Tænd og sluk en LED med en trykknap 
+# Opgave: Tænd og sluk en LED med en trykknap 
 
 >1. Opsætning af Arduino: 
 >    * Tilslut din Arduino til computeren via USB. 
@@ -9,8 +9,9 @@
 >    * Forbind en trykknap til en anden pin (f.eks. pin 2). 
 >3. Variabler og kontrolstrukturer: 
 >    * Definér en variabel for LED-pinden: int ledPin = 13; 
->    * Definér en variabel for trykknap-pinden: int buttonPin = 2; 
-> ## Starte Koden: 
+>    * Definér en variabel for trykknap-pinden: int buttonPin = 2;
+ 
+# Starte Koden: 
 >~~~c
 >void setup() 
 >{
@@ -39,7 +40,7 @@ _**Når opgaven er løst, huske at lægge startekoden på Arduinoen igen, inden 
 
 
 
-## Løsningsforslag
+# Løsningsforslag
 
 >~~~c
 >int ledPin = 13;
